@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Web Resume – Sign In</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f8f9fb 0%, #e9ecf2 100%);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+        'Helvetica Neue', Arial;
+      overflow-x: hidden;
+      padding: 0 60px; /* ✅ adds equal space left and right */
+      box-sizing: border-box;
+    "
+  >
+    <div
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 48px;
+      "
+    >
+      <!-- LEFT IMAGE -->
+      <div
+        style="
+          width: 800px;
+          height: 507px;
+          border-radius: 20px;
+          overflow: hidden;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        "
+      >
+        <img
+          src="assets/0fb178c2358afcfcb7ac76c61361fa2f0ce1bc7a.png"
+          alt="Artwork"
+          style="width: 100%; height: 100%; object-fit: cover"
+        />
+      </div>
+
+      <!-- CARD -->
+      <div
+        style="
+          position: relative;
+          width: 518px;
+          min-height: 562px;
+          background: #fff;
+          border-radius: 22px;
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+          padding: 28px 24px;
+        "
+      >
+        <!-- Floating chips  -->
+        <div
+          style="
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: -64px;
+            display: flex;
+            gap: 8px;
+          "
+        >
+          <div
+            style="
+              padding: 10px 18px;
+              border-radius: 999px;
+              background: #e9edff;
+              color: #334155;
+              font-weight: 600;
+              font-size: 18px;
+            "
+          >
+            Web
+          </div>
+          <div
+            style="
+              padding: 10px 18px;
+              border-radius: 999px;
+              background: #4f5dff;
+              color: #fff;
+              font-weight: 600;
+              font-size: 18px;
+            "
+          >
+            Resume
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div
+          style="
+            width: 171px;
+            height: 48px;
+            background: #f3f4f6;
+            border-radius: 30px;
+            padding: 4px;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            justify-content: space-between;
+            margin: 8px 0 18px 0;
+          "
+        >
+          <button
+            style="
+              flex: 1;
+              height: 100%;
+              border: 0;
+              border-radius: 30px;
+              background: #ffffff;
+              color: #111827;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            Sign up
+          </button>
+          <button
+            style="
+              flex: 1;
+              height: 100%;
+              border: 0;
+              border-radius: 30px;
+              background: #e5e7eb;
+              color: #111827;
+              font-weight: 600;
+              cursor: pointer;
+            "
+          >
+            Sign in
+          </button>
+        </div>
+
+        <h1
+          style="
+            margin: 6px 0 16px 0;
+            font-size: 24px;
+            line-height: 1.25;
+            color: #0f172a;
+            font-weight: 700;
+          "
+        >
+          Sign into your account
+        </h1>
+
+        <!-- Form -->
+        <form
+          style="
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 470px;
+          "
+        >
+          <input
+            type="email"
+            placeholder="Email"
+            style="
+              box-sizing: border-box;
+              width: 470px;
+              height: 48px;
+              border: 1px solid #e5e7eb;
+              border-radius: 12px;
+              padding: 0 14px;
+              font-size: 16px;
+              outline: none;
+            "
+          />
+
+          <div style="display: flex; gap: 0; width: 470px; height: 48px">
+            <input
+              type="password"
+              placeholder="Password"
+              style="
+                box-sizing: border-box;
+                width: 426px;
+                height: 48px;
+                border: 1px solid #e5e7eb;
+                border-right: 0;
+                border-top-left-radius: 12px;
+                border-bottom-left-radius: 12px;
+                padding: 0 14px;
+                font-size: 16px;
+                outline: none;
+              "
+            />
+            <div
+              style="
+                box-sizing: border-box;
+                width: 44px;
+                height: 48px;
+                border: 1px solid #e5e7eb;
+                border-top-right-radius: 12px;
+                border-bottom-right-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #64748b;
+              "
+            >
+              👁️
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            style="
+              width: 470px;
+              height: 48px;
+              border: 0;
+              border-radius: 12px;
+              background: #4f5dff;
+              color: #fff;
+              font-weight: 700;
+              font-size: 16px;
+              cursor: pointer;
+            "
+          >
+            Sign in
+          </button>
+        </form>
+
+        <div style="width: 470px; margin: 12px 0 4px 0; text-align: center">
+          <a
+            href="#"
+            style="
+              text-decoration: none;
+              color: #4f5dff;
+              font-weight: 600;
+              font-size: 14px;
+            "
+            >Forgot Password?</a
+          >
+        </div>
+
+        <div
+          style="
+            width: 470px;
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+          "
+        >
+          <div style="flex: 1; height: 1px; background: #edeff3"></div>
+          <div style="font-size: 12px; color: #6b7280">OR SIGN IN WITH</div>
+          <div style="flex: 1; height: 1px; background: #edeff3"></div>
+        </div>
+
+        <button
+          style="
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 470px;
+            height: 48px;
+            border: 1px solid #e5e7eb;
+            background: #fff;
+            border-radius: 12px;
+            cursor: pointer;
+            padding: 0 14px;
+          "
+        >
+          <img
+            src="https://www.gstatic.com/images/branding/product/1x/gsa_64dp.png"
+            alt=""
+            style="width: 20px; height: 20px"
+          />
+          <span style="font-weight: 600; color: #111827; font-size: 14px"
+            >Continue with Google</span
+          >
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
